@@ -1,141 +1,191 @@
-# 🚀 Welcome to Z.ai Code Scaffold
+# 🚀 Bienvenido a Z.ai Code Scaffold
 
-A modern, production-ready web application scaffold powered by cutting-edge technologies, designed to accelerate your development with [Z.ai](https://chat.z.ai)'s AI-powered coding assistance.
-
-## ✨ Technology Stack
-
-This scaffold provides a robust foundation built with:
-
-### 🎯 Core Framework
-- **⚡ Next.js 15** - The React framework for production with App Router
-- **📘 TypeScript 5** - Type-safe JavaScript for better developer experience
-- **🎨 Tailwind CSS 4** - Utility-first CSS framework for rapid UI development
-
-### 🧩 UI Components & Styling
-- **🧩 shadcn/ui** - High-quality, accessible components built on Radix UI
-- **🎯 Lucide React** - Beautiful & consistent icon library
-- **🌈 Framer Motion** - Production-ready motion library for React
-- **🎨 Next Themes** - Perfect dark mode in 2 lines of code
-
-### 📋 Forms & Validation
-- **🎣 React Hook Form** - Performant forms with easy validation
-- **✅ Zod** - TypeScript-first schema validation
-
-### 🔄 State Management & Data Fetching
-- **🐻 Zustand** - Simple, scalable state management
-- **🔄 TanStack Query** - Powerful data synchronization for React
-- **🌐 Axios** - Promise-based HTTP client
-
-### 🗄️ Database & Backend
-- **🗄️ Prisma** - Next-generation Node.js and TypeScript ORM
-- **🔐 NextAuth.js** - Complete open-source authentication solution
-
-### 🎨 Advanced UI Features
-- **📊 TanStack Table** - Headless UI for building tables and datagrids
-- **🖱️ DND Kit** - Modern drag and drop toolkit for React
-- **📊 Recharts** - Redefined chart library built with React and D3
-- **🖼️ Sharp** - High performance image processing
-
-### 🌍 Internationalization & Utilities
-- **🌍 Next Intl** - Internationalization library for Next.js
-- **📅 Date-fns** - Modern JavaScript date utility library
-- **🪝 ReactUse** - Collection of essential React hooks for modern development
-
-## 🎯 Why This Scaffold?
-
-- **🏎️ Fast Development** - Pre-configured tooling and best practices
-- **🎨 Beautiful UI** - Complete shadcn/ui component library with advanced interactions
-- **🔒 Type Safety** - Full TypeScript configuration with Zod validation
-- **📱 Responsive** - Mobile-first design principles with smooth animations
-- **🗄️ Database Ready** - Prisma ORM configured for rapid backend development
-- **🔐 Auth Included** - NextAuth.js for secure authentication flows
-- **📊 Data Visualization** - Charts, tables, and drag-and-drop functionality
-- **🌍 i18n Ready** - Multi-language support with Next Intl
-- **🚀 Production Ready** - Optimized build and deployment settings
-- **🤖 AI-Friendly** - Structured codebase perfect for AI assistance
-
-## 🚀 Quick Start
-
-```bash
-# Install dependencies
-npm install
-
-# Start development server
-npm run dev
-
-# Build for production
-npm run build
-
-# Start production server
-npm start
-```
-
-Open [http://localhost:3000](http://localhost:3000) to see your application running.
-
-## 🤖 Powered by Z.ai
-
-This scaffold is optimized for use with [Z.ai](https://chat.z.ai) - your AI assistant for:
-
-- **💻 Code Generation** - Generate components, pages, and features instantly
-- **🎨 UI Development** - Create beautiful interfaces with AI assistance  
-- **🔧 Bug Fixing** - Identify and resolve issues with intelligent suggestions
-- **📝 Documentation** - Auto-generate comprehensive documentation
-- **🚀 Optimization** - Performance improvements and best practices
-
-Ready to build something amazing? Start chatting with Z.ai at [chat.z.ai](https://chat.z.ai) and experience the future of AI-powered development!
-
-## 📁 Project Structure
-
-```
-src/
-├── app/                 # Next.js App Router pages
-├── components/          # Reusable React components
-│   └── ui/             # shadcn/ui components
-├── hooks/              # Custom React hooks
-└── lib/                # Utility functions and configurations
-```
-
-## 🎨 Available Features & Components
-
-This scaffold includes a comprehensive set of modern web development tools:
-
-### 🧩 UI Components (shadcn/ui)
-- **Layout**: Card, Separator, Aspect Ratio, Resizable Panels
-- **Forms**: Input, Textarea, Select, Checkbox, Radio Group, Switch
-- **Feedback**: Alert, Toast (Sonner), Progress, Skeleton
-- **Navigation**: Breadcrumb, Menubar, Navigation Menu, Pagination
-- **Overlay**: Dialog, Sheet, Popover, Tooltip, Hover Card
-- **Data Display**: Badge, Avatar, Calendar
-
-### 📊 Advanced Data Features
-- **Tables**: Powerful data tables with sorting, filtering, pagination (TanStack Table)
-- **Charts**: Beautiful visualizations with Recharts
-- **Forms**: Type-safe forms with React Hook Form + Zod validation
-
-### 🎨 Interactive Features
-- **Animations**: Smooth micro-interactions with Framer Motion
-- **Drag & Drop**: Modern drag-and-drop functionality with DND Kit
-- **Theme Switching**: Built-in dark/light mode support
-
-### 🔐 Backend Integration
-- **Authentication**: Ready-to-use auth flows with NextAuth.js
-- **Database**: Type-safe database operations with Prisma
-- **API Client**: HTTP requests with Axios + TanStack Query
-- **State Management**: Simple and scalable with Zustand
-
-### 🌍 Production Features
-- **Internationalization**: Multi-language support with Next Intl
-- **Image Optimization**: Automatic image processing with Sharp
-- **Type Safety**: End-to-end TypeScript with Zod validation
-- **Essential Hooks**: 100+ useful React hooks with ReactUse for common patterns
-
-## 🤝 Get Started with Z.ai
-
-1. **Clone this scaffold** to jumpstart your project
-2. **Visit [chat.z.ai](https://chat.z.ai)** to access your AI coding assistant
-3. **Start building** with intelligent code generation and assistance
-4. **Deploy with confidence** using the production-ready setup
+Una plantilla moderna y lista para producción, impulsada por tecnologías de vanguardia, diseñada para acelerar tu desarrollo con la asistencia de codificación con IA de [Z.ai](https://chat.z.ai).
 
 ---
 
-Built with ❤️ for the developer community. Supercharged by [Z.ai](https://chat.z.ai) 🚀
+## ✨ Pila de Tecnologías
+
+Esta plantilla proporciona una base sólida construida con:
+
+### 🎯 Framework Principal
+
+* **⚡ Next.js 15** - El framework de React para producción con App Router
+* **📘 TypeScript 5** - JavaScript con tipado estático para una mejor experiencia de desarrollo
+* **🎨 Tailwind CSS 4** - Framework CSS basado en utilidades para un desarrollo de interfaz rápido
+
+---
+
+### 🧩 Componentes de UI y Estilos
+
+* **🧩 shadcn/ui** - Componentes de alta calidad y accesibles basados en Radix UI
+* **🎯 Lucide React** - Librería de íconos moderna y consistente
+* **🌈 Framer Motion** - Librería de animaciones lista para producción en React
+* **🎨 Next Themes** - Modo oscuro perfecto con solo 2 líneas de código
+
+---
+
+### 📋 Formularios y Validación
+
+* **🎣 React Hook Form** - Formularios rápidos y eficientes con validación sencilla
+* **✅ Zod** - Validación de esquemas con soporte total para TypeScript
+
+---
+
+### 🔄 Manejo de Estado y Obtención de Datos
+
+* **🐻 Zustand** - Manejo de estado simple y escalable
+* **🔄 TanStack Query** - Sincronización de datos avanzada para React
+* **🌐 Axios** - Cliente HTTP basado en promesas
+
+---
+
+### 🗄️ Base de Datos y Backend
+
+* **🗄️ Prisma** - ORM de nueva generación para Node.js y TypeScript
+* **🔐 NextAuth.js** - Solución completa y de código abierto para autenticación
+
+---
+
+### 🎨 Funciones Avanzadas de Interfaz
+
+* **📊 TanStack Table** - UI sin encabezado para construir tablas y datagrids
+* **🖱️ DND Kit** - Librería moderna de arrastrar y soltar para React
+* **📊 Recharts** - Librería de gráficos construida con React y D3
+* **🖼️ Sharp** - Procesamiento de imágenes de alto rendimiento
+
+---
+
+### 🌍 Internacionalización y Utilidades
+
+* **🌍 Next Intl** - Librería de internacionalización para Next.js
+* **📅 Date-fns** - Utilidades modernas para manejar fechas en JavaScript
+* **🪝 ReactUse** - Colección de hooks esenciales de React para desarrollo moderno
+
+---
+
+## 🎯 ¿Por qué usar esta plantilla?
+
+* **🏎️ Desarrollo Rápido** - Herramientas preconfiguradas y mejores prácticas
+* **🎨 Interfaz Hermosa** - Librería completa de componentes shadcn/ui con interacciones avanzadas
+* **🔒 Tipado Seguro** - Configuración completa de TypeScript con validación Zod
+* **📱 Responsive** - Diseño adaptable con animaciones fluidas
+* **🗄️ Base de Datos Lista** - Prisma ORM configurado para backend rápido
+* **🔐 Autenticación Incluida** - NextAuth.js para flujos de inicio de sesión seguros
+* **📊 Visualización de Datos** - Gráficos, tablas y funciones de arrastrar y soltar
+* **🌍 Soporte Multi-idioma** - Internacionalización con Next Intl
+* **🚀 Lista para Producción** - Configuración optimizada para despliegue
+* **🤖 Compatible con IA** - Código estructurado ideal para asistencia de IA
+
+---
+
+## 🚀 Inicio Rápido
+
+```bash
+# Instalar dependencias
+npm install
+
+# Iniciar servidor de desarrollo
+npm run dev
+
+# Compilar para producción
+npm run build
+
+# Iniciar servidor en producción
+npm start
+```
+
+Abre [http://localhost:3000](http://localhost:3000) para ver tu aplicación en ejecución.
+
+---
+
+## 🤖 Impulsado por Z.ai
+
+Esta plantilla está optimizada para usarse con [Z.ai](https://chat.z.ai), tu asistente de IA para:
+
+* **💻 Generación de Código** - Crea componentes, páginas y funciones al instante
+* **🎨 Desarrollo de Interfaces** - Diseña interfaces hermosas con ayuda de la IA
+* **🔧 Corrección de Errores** - Detecta y soluciona errores con sugerencias inteligentes
+* **📝 Documentación** - Genera documentación completa automáticamente
+* **🚀 Optimización** - Mejora el rendimiento y aplica buenas prácticas
+
+¿Listo para construir algo increíble?
+Empieza a chatear con Z.ai en [chat.z.ai](https://chat.z.ai) y experimenta el futuro del desarrollo impulsado por IA.
+
+---
+
+## 📁 Estructura del Proyecto
+
+```
+src/
+├── app/                 # Páginas con App Router de Next.js
+├── components/          # Componentes reutilizables de React
+│   └── ui/              # Componentes de shadcn/ui
+├── hooks/               # Hooks personalizados de React
+└── lib/                 # Funciones y configuraciones utilitarias
+```
+
+---
+
+## 🎨 Funciones y Componentes Disponibles
+
+Esta plantilla incluye un conjunto completo de herramientas modernas para desarrollo web:
+
+### 🧩 Componentes de UI (shadcn/ui)
+
+* **Diseño**: Card, Separator, Aspect Ratio, Resizable Panels
+* **Formularios**: Input, Textarea, Select, Checkbox, Radio Group, Switch
+* **Retroalimentación**: Alert, Toast (Sonner), Progress, Skeleton
+* **Navegación**: Breadcrumb, Menubar, Navigation Menu, Pagination
+* **Superposición**: Dialog, Sheet, Popover, Tooltip, Hover Card
+* **Visualización de Datos**: Badge, Avatar, Calendar
+
+---
+
+### 📊 Funciones Avanzadas de Datos
+
+* **Tablas**: Tablas potentes con ordenamiento, filtrado y paginación (TanStack Table)
+* **Gráficos**: Visualizaciones hermosas con Recharts
+* **Formularios**: Formularios seguros con React Hook Form + validación Zod
+
+---
+
+### 🎨 Funciones Interactivas
+
+* **Animaciones**: Microinteracciones suaves con Framer Motion
+* **Arrastrar y Soltar**: Funcionalidad moderna con DND Kit
+* **Cambio de Tema**: Modo claro/oscuro integrado
+
+---
+
+### 🔐 Integración con Backend
+
+* **Autenticación**: Flujos listos para usar con NextAuth.js
+* **Base de Datos**: Operaciones seguras con Prisma
+* **Cliente API**: Peticiones HTTP con Axios + TanStack Query
+* **Manejo de Estado**: Simple y escalable con Zustand
+
+---
+
+### 🌍 Funciones para Producción
+
+* **Internacionalización**: Soporte multi-idioma con Next Intl
+* **Optimización de Imágenes**: Procesamiento automático con Sharp
+* **Tipado Seguro**: Tipado total con TypeScript y validación Zod
+* **Hooks Esenciales**: Más de 100 hooks útiles con ReactUse
+
+---
+
+## 🤝 Cómo Empezar con Z.ai
+
+1. **Clona esta plantilla** para iniciar tu proyecto
+2. **Visita [chat.z.ai](https://chat.z.ai)** para acceder a tu asistente de IA
+3. **Empieza a construir** con generación de código inteligente
+4. **Despliega con confianza** usando la configuración lista para producción
+
+---
+
+Hecho con ❤️ para la comunidad de desarrolladores.
+Impulsado por [Z.ai](https://chat.z.ai) 🚀
+
+---
